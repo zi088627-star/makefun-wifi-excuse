@@ -1,4 +1,6 @@
 ![make.fun](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73.svg)
+![rank](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/zi088627-star/makefun-wifi-excuse/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/zi088627-star/makefun-wifi-excuse/reward.svg)
 
 # Wi-Fi Excuse
 
